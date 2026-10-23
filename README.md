@@ -332,3 +332,9 @@ arquivo-666/
     ├── npcs/
     ├── protagonista/
     └── viloes/
+```
+## 12. Andamento do jogo
+
+- Analizando o que eu já possuo, fiz 3% do meu jogo. Pretendo acelerar o projeto o quanto antes.
+- Não possuo 1/3 do que prometi.
+- Mudei a documentação, poucas mudanças que fiz.
