@@ -1,0 +1,2 @@
+Execute Inicio.py ou main.py. Movimento: WASD/setas, Shift corre, ESC pausa.
+SUS e Departamento de Policia usam as artes originais enviadas no arquivo Tallys.zip. Escala 96/13 baseada na medida da porta informada.
