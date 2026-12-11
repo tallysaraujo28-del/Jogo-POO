@@ -2,25 +2,33 @@
 
 ## 1. Visão Geral
 
-**Arquivo: 666** é um jogo de investigação e ação em mundo aberto, ambientado na cidade de **Cine City**. O protagonista, **John Souza**, é um investigador criminal da Polícia Federal que acaba descobrindo que a cidade abriga vários assassinos em série e outras ameaças inspiradas em figuras famosas do cinema e de outras obras de ficção.
+**Arquivo: 666** é um jogo de investigação criminal, ação e terror, ambientado na cidade fictícia de **Cine City**. O protagonista, **John Souza**, é um investigador criminal da Polícia Federal encarregado de investigar um homicídio e localizar um assassino conhecido como Michael Myers.
 
-- **Gênero:** Investigação / Ação / Mundo aberto
+O jogo possui uma estética em pixel art, com uma ambientação noturna inspirada na cidade de Haddonfield, do filme Halloween.
+
+- **Gênero:** Investigação / Ação / Terror / RPG
 - **Plataforma:** PC (Windows)
-- **Tecnologia:** Python + Pygame
+- **Linguagem:** Python
+- **Biblioteca:** Pygame
+- **Estilo gráfico:** Pixel Art 2D
+- **Perspectiva:** Top-down
+- **Paradigma:** Programação Orientada a Objetos (POO)
 
 ---
 
 ## 2. Objetivo do Jogo
 
-O jogador precisa desvendar uma série de casos, cada um representado por uma fase com um antagonista principal.
+O jogador precisa solucionar um caso de homicídio ocorrido em Cine City, identificando o responsável e neutralizando a ameaça.
 
-- Cada caso deve ser investigado por meio da coleta de pistas, interrogatórios, exploração da cidade e resolução de enigmas.
-- As missões podem envolver combate, perseguições, furtividade, sobrevivência, manipulação e escolhas de diálogo.
-- Os casos principais terminam quando o antagonista é derrotado, preso ou neutralizado, conforme as possibilidades da missão.
-- As missões secundárias apresentam ameaças independentes, recompensas e histórias adicionais.
-- Um caso secreto oferece um desafio excepcionalmente difícil.
-- O confronto final envolve Jigsaw e conecta os acontecimentos dos casos anteriores.
-- O jogo é vencido ao concluir todos os casos principais.
+Para concluir o caso, o jogador deve:
+
+- Explorar a cidade.
+- Conversar com policiais e testemunhas.
+- Coletar informações sobre o suspeito.
+- Investigar o corpo encontrado.
+- Consultar o bloco de notas.
+- Localizar Michael Myers.
+- Derrotar Michael Myers em combate.
 
 ---
 
@@ -28,313 +36,409 @@ O jogador precisa desvendar uma série de casos, cada um representado por uma fa
 
 **John Souza** é um investigador criminal da Polícia Federal com quatro anos de serviço. Apesar da experiência, é um pouco incompetente, o que dá um tom de humor e humanidade ao personagem.
 
-**Movimentação:** anda devagar, mas pode correr.
+### 3.1. Aparências
 
-### Status
+Antes de iniciar a partida, o jogador pode escolher entre três aparências do protagonista:
 
-| Status | Descrição |
-|---|---|
-| Pontos de Vida (PV) | Saúde do personagem |
-| Pontos de Esforço (PE) | Usados em ações especiais, como correr e utilizar habilidades |
-| Pontos de Experiência (EXP) | Utilizados na progressão do personagem |
-| Dinheiro | Utilizado para comprar itens e equipamentos |
+- John careca.
+- John com cabelo.
+- John com chapéu.
 
-### Atributos principais
+A escolha modifica apenas a aparência do personagem.
 
-| Atributo | Função |
-|---|---|
-| Força | Dano em combate corpo a corpo |
-| Agilidade | Velocidade, movimentação e esquiva |
-| Inteligência | Investigação, puzzles e análise de pistas |
-| Vigor | Vida e resistência |
-| Carisma | Interações com NPCs, interrogatórios e negociação de preços |
+### 3.2. Movimentação
 
-Os atributos podem influenciar os diálogos, as opções de investigação e a resolução de determinadas situações. Uma abordagem inadequada pode dificultar um caso, enquanto uma escolha inteligente pode evitar um confronto desnecessário.
+- Movimentação em quatro direções.
+- Animações de caminhada.
+- Sistema de corrida.
+- Consumo e recuperação de fôlego.
+- Sistema de colisões com construções.
+- Câmera que acompanha o protagonista.
 
----
+### 3.3. Status
 
-## 4. Inimigos e Obstáculos
-
-Os antagonistas incluem chefes principais, subchefes, capangas e inimigos comuns. Cada categoria apresenta desafios diferentes.
-
-### 4.1. Tipos de comportamento
-
-- **Diretos:** partem para o confronto aberto.
-- **Táticos e furtivos:** utilizam armadilhas, emboscadas e manipulação.
-- **Investigativos:** exigem a descoberta de pistas e a análise de contradições.
-- **Sobrenaturais:** apresentam habilidades fora do comum.
-- **Experimentais:** são criaturas resultantes de experiências científicas ou transformações.
-- **Perseguidores:** pressionam o jogador durante fugas e sequências de sobrevivência.
-
-Ao ser atingido por um inimigo, o jogador pode perder pontos de vida ou sofrer efeitos negativos. Se os PV chegarem a zero, ocorre a derrota.
-
-### 4.2. Chefes principais
-
-Os chefes principais constituem a progressão central da história. Cada um possui uma identidade de gameplay própria.
-
-#### Chefe 1 — Michael Myers
-
-**Estilo:** terror, sobrevivência e exploração.
-
-Michael Myers é uma ameaça persistente que pressiona John durante a investigação. O jogador precisa explorar áreas da cidade, encontrar recursos e preparar-se para o confronto.
-
-- Exploração de ambientes perigosos.
-- Coleta de itens e recursos.
-- Fugas e momentos de perseguição.
-- Combate contra uma ameaça difícil de deter.
-
-O objetivo é transmitir a sensação de estar sendo perseguido por alguém que não desiste facilmente.
-
-#### Chefe 2 — Ghostface
-
-**Estilo:** investigação criminal, interrogatórios e combate.
-
-O caso de Ghostface é centrado na investigação de assassinatos e na descoberta da identidade dos responsáveis. A ameaça pode envolver mais de uma pessoa utilizando a identidade de Ghostface.
-
-- Coleta e comparação de provas.
-- Interrogatórios de suspeitos.
-- Identificação de contradições.
-- Combate corpo a corpo e perseguições.
-- Decisões que podem facilitar ou dificultar a investigação.
-
-O jogador precisa utilizar os atributos de John para descobrir quem está por trás dos crimes.
-
-#### Chefe 3 — Krampus
-
-**Estilo:** combate contra grupos de inimigos e sobrevivência.
-
-Krampus representa uma ameaça acompanhada por criaturas e capangas. A missão concentra-se na sobrevivência diante de vários inimigos, na exploração de uma área perigosa e na preparação para o confronto principal.
-
-- Combate contra grupos de criaturas.
-- Administração de recursos e itens.
-- Exploração de áreas hostis.
-- Enfrentamento de inimigos com comportamentos variados.
-
-A ambientação pode explorar o imaginário natalino sombrio associado ao personagem, sem exigir que todos os casos aconteçam durante a mesma época do ano.
-
-#### Chefe 4 — Predator
-
-**Estilo:** caça, furtividade e combate tático.
-
-Predator é um caçador tecnologicamente avançado que transforma John em sua presa. Diferentemente de Michael Myers, sua ameaça está na capacidade de rastrear, observar e atacar de maneira estratégica.
-
-- Encontrar sinais da presença do caçador.
-- Utilizar o ambiente para evitar ser detectado.
-- Preparar equipamentos e estratégias.
-- Sobreviver a ataques de um inimigo tecnologicamente superior.
-- Identificar oportunidades para contra-atacar.
-
-O jogador precisa observar o comportamento do inimigo e escolher cuidadosamente quando lutar ou fugir.
-
-#### Chefe 5 — Jigsaw
-
-**Estilo:** puzzles, investigação e suspense psicológico.
-
-Jigsaw é o antagonista do confronto final. Sua missão coloca à prova a capacidade de John de analisar pistas, resolver enigmas e tomar decisões sob pressão.
-
-- Puzzles e armadilhas.
-- Exploração de ambientes fechados.
-- Decisões com consequências.
-- Investigação das conexões entre os casos anteriores.
-- Revelações sobre a trama central.
-
-O confronto final reúne elementos dos desafios anteriores e revela a ligação de Jigsaw com os acontecimentos da cidade. A forma exata como os outros antagonistas se relacionam com seu plano será definida durante o desenvolvimento da história.
-
-### 4.3. Subchefes de missões secundárias
-
-Os subchefes são antagonistas de missões opcionais. Cada um possui uma mecânica própria e amplia a variedade de desafios do jogo.
-
-#### Subchefe 1 — Christine
-
-**Origem:** *Christine*.
-
-**Estilo:** perseguição e sabotagem.
-
-Christine é um carro assassino que ameaça John durante uma missão secundária.
-
-- Perseguições pelas ruas de Cine City.
-- Utilização do cenário para escapar.
-- Descoberta de maneiras de impedir os ataques do veículo.
-- Possibilidade de sabotagem para neutralizar a ameaça.
-
-A missão deve aproveitar os sistemas existentes de movimentação e combate, evitando a necessidade de criar um sistema completo de direção caso isso aumente demais o escopo do projeto.
-
-#### Subchefe 2 — Chucky
-
-**Origem:** *Brinquedo Assassino* (*Child's Play*).
-
-**Estilo:** emboscadas, armadilhas e suspense.
-
-Chucky é um inimigo pequeno, traiçoeiro e imprevisível, capaz de surpreender John quando ele menos espera.
-
-- Emboscadas em ambientes fechados.
-- Armadilhas e objetos utilizados contra o jogador.
-- Busca por pistas sobre os ataques.
-- Combate adaptado ao tamanho e ao comportamento do personagem.
-- Possibilidade de situações de humor sombrio.
-
-A missão deve se diferenciar dos confrontos contra inimigos grandes, priorizando a atenção ao ambiente e a prevenção de surpresas.
-
-#### Subchefe 3 — Jason Voorhees
-
-**Origem:** *Sexta-Feira 13* (*Friday the 13th*).
-
-**Estilo:** sobrevivência extrema.
-
-Jason aparece em um **caso secreto**, desbloqueado por condições especiais ainda a serem definidas.
-
-- Um inimigo excepcionalmente resistente e perigoso.
-- Recursos limitados e necessidade de preparação.
-- Fugas, exploração e uso estratégico do ambiente.
-- Um desafio mais difícil que os confrontos comuns.
-
-Jason é concebido como uma ameaça superior aos chefes convencionais. Por isso, seu caso deve ser opcional e especialmente desafiador, sem comprometer o equilíbrio da progressão principal.
-
-#### Subchefe 4 — Johan Liebert
-
-**Origem:** anime e mangá *Monster*.
-
-**Estilo:** investigação, manipulação psicológica e diálogos.
-
-Johan representa uma ameaça humana cuja principal força está na inteligência e na manipulação de outras pessoas.
-
-- Investigação de crimes e desaparecimentos.
-- Interrogatórios e análise de depoimentos.
-- Descoberta de contradições e relações entre personagens.
-- Escolhas de diálogo que influenciam o andamento da missão.
-- Possibilidade de evitar confrontos por meio de uma investigação bem conduzida.
-
-A missão deve priorizar o raciocínio e a descoberta da verdade, em vez de transformar Johan em um chefe de combate convencional.
-
-#### Subchefe 5 — Monstro de Frankenstein
-
-**Origem:** *Frankenstein*, de Mary Shelley, e suas adaptações.
-
-**Estilo:** horror científico, combate e escolhas morais.
-
-A criatura é resultado de uma experiência científica e apresenta grande força física. Apesar de sua aparência ameaçadora, sua história pode explorar o sofrimento, a rejeição e as consequências de sua criação.
-
-- Investigação de um laboratório ou local relacionado à experiência.
-- Descoberta da origem da criatura.
-- Exploração de registros e evidências científicas.
-- Combate contra um inimigo forte e resistente.
-- Possibilidade de encontrar uma solução que não dependa necessariamente de matar a criatura.
-
-O verdadeiro responsável pela tragédia pode ser o criador, permitindo que o jogador questione quem deve ser responsabilizado pelos acontecimentos.
-
----
-
-## 5. Cenário
-
-O jogo se passa nas diferentes áreas de **Cine City**, uma metrópole comum com alguns easter eggs que fazem referência ao cinema.
-
-- O objetivo final de cada caso principal é localizar e enfrentar seu antagonista.
-- As missões secundárias podem acontecer em bairros, edifícios abandonados, laboratórios e outras áreas específicas.
-- O caso secreto de Jason pode utilizar uma área isolada da cidade, como uma floresta.
-- Os ambientes devem contribuir para a identidade de cada missão.
-- A cidade deve permitir exploração sem ultrapassar os limites definidos para o mapa.
-
-### Obtenção de itens
-
-Os itens podem ser obtidos de três formas:
-
-- Entregues por NPCs.
-- Encontrados em cenas de crime e locais exploráveis.
-- Deixados por inimigos ou descobertos durante missões.
-
----
-
-## 6. Progressão e Recompensas
-
-| Recurso | Formato inicial | Como obter |
+| Status | Valor inicial | Descrição |
 |---|---|---|
-| Experiência | EXP: 0 | Derrotar inimigos e completar missões |
-| Dinheiro | R$ 0,00 | Completar missões, derrotar inimigos e participar de eventos paralelos |
-| Progresso do caso | 0% | Coletar pistas, cumprir objetivos e avançar na investigação |
+| Pontos de Vida (PV) | 50 | Saúde utilizada durante o combate |
+| Fôlego | 420 | Utilizado durante a corrida |
+| Velocidade | 4 | Velocidade normal de movimentação |
 
-As missões secundárias podem conceder dinheiro, experiência, equipamentos ou informações úteis para a investigação.
+### 3.4. Atributos principais
 
-O progresso do caso deve refletir os objetivos concluídos, e não apenas a quantidade de inimigos derrotados.
+| Atributo | Valor inicial |
+|---|---|
+| Força | 1 |
+| Agilidade | 1 |
+| Inteligência | 1 |
+| Vigor | 3 |
+| Sabedoria | 1 |
+
+Os atributos estão definidos na classe `Protagonista`, localizada no arquivo `Prota.py`.
+
+Atualmente, a Agilidade e o Vigor influenciam a velocidade e o fôlego do personagem. Os demais atributos ainda não possuem aplicação direta na jogabilidade.
 
 ---
 
-## 7. Sistema de Vida
+## 4. Personagens Secundários (NPCs)
 
-- **Vida inicial:** `10 + Vigor inicial`.
-- A vida máxima aumenta conforme o atributo Vigor evolui.
-- O jogador perde vida ao ser atacado por inimigos ou sofrer efeitos como envenenamento e sangramento.
-- Itens de recuperação podem restaurar pontos de vida, conforme suas regras específicas.
-- Ao chegar a zero PV, o jogador perde a partida ou retorna ao ponto de recuperação definido pelo sistema de jogo.
+Os personagens secundários fornecem informações importantes para o andamento da investigação.
+
+### Frank Hawkins
+
+Policial responsável por fornecer informações sobre a movimentação de Michael Myers nas proximidades da cidade.
+
+### Agente Ferreira
+
+Agente que fornece informações sobre a possível localização do suspeito nas proximidades do Departamento de Polícia.
+
+### Atendente Clara
+
+Atendente que presenciou uma movimentação suspeita e fornece informações relevantes sobre o assassino.
+
+### Testemunha Raul
+
+Testemunha que ouviu gritos e fornece informações sobre o homicídio ocorrido na cidade.
+
+### Dr. Samuel J. Loomis
+
+Psiquiatra que conhece o passado de Michael Myers e auxilia John na identificação do assassino.
+
+Seu depoimento é fundamental para liberar o confronto contra Michael.
 
 ---
 
-## 8. Controles
+## 5. Caso Principal
+
+### Caso 01 — Halloween
+
+**Antagonista:** Michael Myers.
+
+**Estilo:** Investigação criminal, terror, exploração e combate.
+
+Durante uma noite em Cine City, um homicídio coloca a cidade em alerta. John Souza é encarregado de investigar o ocorrido e descobrir a identidade do assassino.
+
+Por meio dos depoimentos das testemunhas e dos policiais, John descobre informações sobre um homem mascarado que foi visto nas proximidades do Departamento de Polícia.
+
+### 5.1. Michael Myers
+
+Michael Myers é o principal antagonista do caso.
+
+- Possui 55 pontos de vida.
+- Permanece oculto durante o início da investigação.
+- É revelado após a confirmação de sua identidade.
+- Está localizado atrás do Departamento de Polícia.
+- Possui ataques normais e especiais.
+- Deve ser derrotado para concluir o caso.
+
+Para revelar Michael Myers, o jogador precisa conversar com Dr. Samuel Loomis e pelo menos um dos policiais responsáveis pela investigação.
+
+---
+
+## 6. Sistema de Investigação
+
+O sistema de investigação funciona por meio da exploração do mapa e da interação com personagens e evidências.
+
+### Mecânicas
+
+- Interação com NPCs.
+- Diálogos sequenciais.
+- Coleta de depoimentos.
+- Investigação de evidências.
+- Registro automático de pistas.
+- Desbloqueio do confronto com o antagonista.
+
+As informações coletadas durante a investigação são armazenadas no bloco de notas do protagonista.
+
+### 6.1. Bloco de Notas
+
+O bloco de notas é representado por uma sprite localizada no canto superior direito da tela.
+
+O jogador pode utilizá-lo para consultar:
+
+- Objetivos da investigação.
+- Depoimentos coletados.
+- Evidências encontradas.
+- Informações sobre o suspeito.
+- Andamento do caso.
+
+O bloco pode ser aberto pelo teclado ou clicando diretamente em sua sprite.
+
+---
+
+## 7. Sistema de Combate
+
+O combate acontece em turnos, seguindo um estilo tradicional de RPG.
+
+Durante o confronto, John e Michael realizam ataques alternadamente.
+
+### 7.1. Ataques de John
+
+John utiliza uma pistola Glock durante o combate.
+
+| Ataque | Dano |
+|---|---|
+| Disparo básico | 9 a 14 |
+| Tiro preciso | 15 a 21 |
+
+### 7.2. Ataques de Michael Myers
+
+Michael utiliza uma faca durante o confronto.
+
+| Ataque | Dano |
+|---|---|
+| Facada | 6 a 10 |
+| Golpe brutal | 11 a 16 |
+
+Michael possui aproximadamente 33% de chance de realizar um golpe brutal.
+
+### 7.3. Vitória e Derrota
+
+- **Vitória:** Michael Myers perde todos os seus pontos de vida e o caso é encerrado.
+- **Derrota:** John perde todos os seus pontos de vida.
+
+---
+
+## 8. Cenário
+
+O jogo se passa em um bairro de **Cine City**, inspirado na cidade fictícia de Haddonfield, apresentada na franquia Halloween.
+
+O mapa possui dimensões de 3650 x 3650 pixels.
+
+### Elementos do cenário
+
+- Casas residenciais.
+- Departamento de Polícia.
+- Unidade de saúde (SUS).
+- Cercas.
+- Quintais.
+- Gramados.
+- Calçadas.
+- Postes de iluminação.
+- Folhas de outono.
+- Corpo encontrado na cena do crime.
+
+### 8.1. Sistema de Colisões
+
+As construções possuem áreas de colisão que limitam a movimentação do protagonista.
+
+Os gramados, quintais e calçadas permanecem acessíveis para exploração.
+
+### 8.2. Estilo Visual
+
+- Ambientação noturna.
+- Sprites em pixel art.
+- Personagens com dimensões de 96 x 96 pixels durante a exploração.
+- Spritesheets com quadros de 64 x 64 pixels.
+- Redimensionamento sem suavização para preservar a estética pixel art.
+
+---
+
+## 9. Interface
+
+### 9.1. Menu Principal
+
+O menu principal possui três opções:
+
+- Jogar.
+- Créditos.
+- Sair.
+
+Ao selecionar a opção Jogar, o jogador é direcionado para a escolha da aparência do protagonista.
+
+### 9.2. Interface da Jogabilidade
+
+Durante a exploração, a interface apresenta:
+
+- Pontos de vida de John.
+- Quantidade de pistas coletadas.
+- Instruções dos controles.
+- Ícone do bloco de notas.
+- Caixas de diálogo com NPCs.
+
+### 9.3. Interface de Combate
+
+Durante o combate, a interface apresenta:
+
+- Sprite de John.
+- Sprite de Michael Myers.
+- Pontos de vida dos combatentes.
+- Opções de ataque.
+- Mensagens sobre os acontecimentos do combate.
+
+---
+
+## 10. Trilha Sonora
+
+O jogo utiliza músicas inspiradas na franquia Halloween para complementar sua ambientação.
+
+| Momento | Música | Volume |
+|---|---|---|
+| Menu principal | Laurie's Theme | 55% |
+| Seleção de personagem | Laurie's Theme | 55% |
+| Exploração | Halloween Theme - Chrispy Remix | 40% |
+| Combate | Halloween Theme - Chrispy Remix | 40% |
+
+O gerenciamento das músicas é realizado pelo arquivo `Audio.py`.
+
+As músicas são reproduzidas continuamente e alternadas automaticamente de acordo com a tela do jogo.
+
+---
+
+## 11. Controles
 
 | Tecla | Ação |
 |---|---|
-| ↑ (UP) | Mover para cima |
-| ↓ (DOWN) | Mover para baixo |
-| ← (LEFT) | Mover para a esquerda |
-| → (RIGHT) | Mover para a direita |
-| TAB | Abrir caderno de anotações |
-| ESC | Abrir menu de pausa |
-| SPACE | Ação / interagir |
-| Q | Usar item |
-| W | Atacar |
+| W ou ↑ | Mover para cima |
+| S ou ↓ | Mover para baixo |
+| A ou ← | Mover para a esquerda |
+| D ou → | Mover para a direita |
+| SHIFT | Correr |
+| E | Interagir |
+| SPACE | Interagir ou avançar diálogo |
+| ENTER | Interagir ou avançar diálogo |
+| TAB | Abrir ou fechar o bloco de notas |
+| N | Abrir ou fechar o bloco de notas |
+| ESC | Fechar interface ou retornar ao menu |
+| 1 | Disparo básico durante o combate |
+| 2 | Tiro preciso durante o combate |
+| Botão esquerdo do mouse | Interagir com elementos da interface |
 
 ---
 
-## 9. Fluxo do Jogo
+## 12. Fluxo do Jogo
 
-1. O jogo começa com John em sua sala, onde escolhe o primeiro caso disponível.
-2. Durante a jogabilidade normal, o jogador explora o mapa, enfrenta inimigos e interage com NPCs.
-3. Os minigames de investigação e os puzzles diversificam a experiência.
-4. O jogador coleta pistas e utiliza os atributos de John para superar desafios.
-5. Ao concluir os objetivos de um caso, o jogador pode prender, derrotar ou neutralizar o antagonista, conforme as possibilidades da missão.
-6. As missões secundárias podem ser descobertas durante a exploração ou por meio de NPCs e pistas.
-7. O caso secreto de Jason é desbloqueado por condições especiais.
-8. A conclusão dos casos principais conduz ao confronto final contra Jigsaw.
-9. **Derrota:** os pontos de vida chegam a zero, conforme as regras de recuperação adotadas pelo jogo.
-10. **Vitória:** todos os casos principais são resolvidos e o confronto final é concluído.
-
----
-
-## 10. Regras
-
-- Nem todos os itens terão acesso livre.
-- O jogador não pode ultrapassar os limites da cidade.
-- Nem todos os elementos do cenário são interativos.
-- Não é possível fazer dois casos principais ao mesmo tempo.
-- Missões secundárias podem ser aceitas e concluídas conforme as regras de disponibilidade definidas.
-- Sprites que não fazem parte do chão não podem ser atravessados, salvo exceções programadas.
-- O personagem não se movimenta enquanto o jogo estiver pausado.
-- Só é possível comprar itens se o jogador tiver dinheiro suficiente.
-- Algumas opções de diálogo podem depender dos atributos, das pistas encontradas ou de decisões anteriores.
-- Nem toda situação exige combate: investigação e diálogo podem permitir soluções alternativas.
-- Os poderes e as capacidades dos antagonistas devem ser adaptados ao equilíbrio e às limitações técnicas do jogo.
+1. O jogador inicia o jogo no menu principal.
+2. Seleciona a opção Jogar.
+3. Escolhe a aparência de John Souza.
+4. Inicia a investigação em Cine City.
+5. Explora o mapa e conversa com os NPCs.
+6. Coleta depoimentos e investiga o corpo encontrado.
+7. Consulta as informações registradas no bloco de notas.
+8. Confirma a identidade de Michael Myers.
+9. Localiza Michael atrás do Departamento de Polícia.
+10. Inicia o combate contra o assassino.
+11. Derrota Michael Myers e encerra o caso ou perde o confronto.
 
 ---
 
-## 11. Estrutura do Projeto
+## 13. Regras
 
-Código e sprites ficam em arquivos separados, com organização por responsabilidade:
+- O jogador não pode ultrapassar os limites do mapa.
+- As áreas de colisão das construções não podem ser atravessadas.
+- O jogador precisa estar próximo de um NPC para interagir.
+- O protagonista não pode se movimentar durante os diálogos.
+- O protagonista não pode se movimentar enquanto o bloco de notas estiver aberto.
+- A corrida consome fôlego.
+- O fôlego é recuperado quando o protagonista não está correndo.
+- Michael Myers permanece oculto até que sua identidade seja confirmada.
+- O combate acontece em turnos.
+- A partida termina quando John ou Michael perde todos os seus pontos de vida.
+
+---
+
+## 14. Estrutura do Projeto
 
 ```text
-arquivo-666/
-├── codigo/
-│   ├── mapa.py
-│   ├── npcs.py
-│   ├── protagonista.py
-│   ├── viloes.py
-│   └── main.py
-└── sprites/
-    ├── mapa/
-    ├── npcs/
-    ├── protagonista/
-    └── viloes/
+Jogo POO/
+├── Artes/
+│   ├── Sprites dos protagonistas
+│   ├── Sprites dos NPCs
+│   ├── Sprites de Michael Myers
+│   ├── Sprites das construções
+│   ├── Tilesets
+│   ├── Mapa
+│   └── Sprite do bloco de notas
+│
+├── main.py
+├── Menu.py
+├── Inicio.py
+├── Prota.py
+├── Mapa.py
+├── Audio.py
+├── fundo.jpg
+├── John_Carpenter_Alan_Howarth_-_Laurie_s_Theme_(mp3.pm).mp3
+├── Chrispy_-_Halloween_Theme_Remix_(mp3.pm).mp3
+└── README.md
 ```
-## 12. Andamento do jogo
 
-- Analizando o que eu já possuo, fiz 3% do meu jogo. Pretendo acelerar o projeto o quanto antes.
-- Não possuo 1/3 do que prometi.
-- Mudei a documentação, poucas mudanças que fiz.
+### Responsabilidades dos arquivos
+
+| Arquivo | Responsabilidade |
+|---|---|
+| main.py | Inicialização do jogo |
+| Menu.py | Menu principal e seleção de personagem |
+| Inicio.py | Jogabilidade, investigação, diálogos e combate |
+| Prota.py | Classe e atributos do protagonista |
+| Mapa.py | Construção do mapa e sistema de colisões |
+| Audio.py | Gerenciamento da trilha sonora |
+| Artes/ | Armazenamento dos recursos gráficos |
+
+---
+
+## 15. Instalação e Execução
+
+### Requisitos
+
+- Python 3
+- Pygame
+
+### Instalação do Pygame
+
+```bash
+pip install pygame
+```
+
+### Executar o jogo
+
+Abra o terminal na pasta principal do projeto e execute:
+
+```bash
+python main.py
+```
+
+---
+
+## 16. Andamento do Jogo
+
+### Funcionalidades implementadas
+
+- [x] Menu principal.
+- [x] Tela de créditos.
+- [x] Seleção de personagem.
+- [x] Movimentação do protagonista.
+- [x] Animações de caminhada.
+- [x] Sistema de corrida e fôlego.
+- [x] Câmera dinâmica.
+- [x] Mapa explorável.
+- [x] Sistema básico de colisões.
+- [x] Ambientação noturna.
+- [x] Sprites dos personagens secundários.
+- [x] Interação com NPCs.
+- [x] Sistema de diálogos.
+- [x] Investigação de evidências.
+- [x] Registro de pistas.
+- [x] Bloco de notas.
+- [x] Desbloqueio de Michael Myers.
+- [x] Combate em turnos.
+- [x] Sistema de vitória e derrota.
+- [x] Trilha sonora do menu.
+- [x] Trilha sonora da jogabilidade.
+- [x] Primeiro caso — Halloween.
+
+---
+
+## 17. Créditos
+
+**Desenvolvedor:** Tallys Rafael Silva de Araújo.
+
+**Projeto:** Trabalho de Programação Orientada a Objetos (POO).
+
+**Tecnologias:** Python e Pygame.
+
+**Inspiração:** Franquia cinematográfica Halloween.
+
+Os personagens e as músicas pertencentes à franquia Halloween
+são propriedades de seus respectivos titulares de direitos autorais.
+
+Este projeto foi desenvolvido para fins acadêmicos e educacionais,
+sem finalidade comercial.
