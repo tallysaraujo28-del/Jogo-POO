@@ -68,7 +68,7 @@ class Jogo:
         self.icone_notas = carregar('nota_sprite.png', (50, 50))
         self.icone_notas_grande = carregar('nota_sprite.png', (118, 118))
         self.npcs = [
-            dict(nome='Agente Oliveira', x=570, y=1450, arte=carregar('NPC policial 96x96.png'), dica=0),
+            dict(nome='Frank Hawkins', x=570, y=1450, arte=carregar('NPC policial 96x96.png'), dica=0),
             dict(nome='Atendente Clara', x=1130, y=1370, arte=carregar('NPC atendente 96x96.png'), dica=1),
             dict(nome='Testemunha Raul', x=1570, y=2400, arte=carregar('NPC testemunha 96x96.png'), dica=2),
             dict(nome='Dr. Samuel J. Loomis', x=1090, y=2540, arte=carregar('Dr Samuel Loomis.png', (96, 96)), dica=3),
@@ -90,9 +90,9 @@ class Jogo:
     def falas(self, pessoa):
         indice = pessoa['dica']
         falas = {
-            0: ["John: Agente Oliveira, houve alguma movimentacao suspeita?",
-                "Oliveira: Um homem de macacao azul e mascara branca passou por aqui.",
-                "Oliveira: Ele caminhou em direcao ao departamento. Nao respondeu quando o chamei."],
+            0: ["John: Oficial Hawkins, houve alguma movimentacao suspeita?",
+                "Hawkins: Um homem de macacao azul e mascara branca passou por aqui.",
+                "Hawkins: Ele caminhou em direcao ao departamento. Nao respondeu quando o chamei."],
             1: ["Clara: Doutor, o senhor e o investigador novo?",
                 "John: Exatamente. Viu um homem de mascara?",
                 "Clara: Vi, sim. Nao parecia fantasiado. Estava segurando algo brilhante."],
